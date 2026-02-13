@@ -1,0 +1,168 @@
+{
+  "version": "0.1.0",
+  "name": "token_program",
+  "instructions": [
+    {
+      "name": "create",
+      "accounts": [
+        {
+          "name": "token_def",
+          "writable": true,
+          "signer": false,
+          "init": true
+        },
+        {
+          "name": "holding",
+          "writable": true,
+          "signer": false,
+          "init": true
+        }
+      ],
+      "args": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "supply",
+          "type": "u128"
+        }
+      ]
+    },
+    {
+      "name": "mint",
+      "accounts": [
+        {
+          "name": "token_def",
+          "writable": true,
+          "signer": false,
+          "init": false
+        },
+        {
+          "name": "holding",
+          "writable": true,
+          "signer": false,
+          "init": false
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u128"
+        }
+      ]
+    },
+    {
+      "name": "transfer",
+      "accounts": [
+        {
+          "name": "token_def",
+          "writable": false,
+          "signer": false,
+          "init": false
+        },
+        {
+          "name": "from",
+          "writable": true,
+          "signer": false,
+          "init": false
+        },
+        {
+          "name": "to",
+          "writable": true,
+          "signer": false,
+          "init": false
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u128"
+        }
+      ]
+    },
+    {
+      "name": "burn",
+      "accounts": [
+        {
+          "name": "token_def",
+          "writable": true,
+          "signer": false,
+          "init": false
+        },
+        {
+          "name": "holding",
+          "writable": true,
+          "signer": false,
+          "init": false
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u128"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "TokenDefinition",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "total_supply",
+            "type": "u128"
+          },
+          {
+            "name": "decimals",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Holding",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "balance",
+            "type": "u128"
+          },
+          {
+            "name": "owner",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "InsufficientBalance",
+      "msg": "Insufficient balance for operation"
+    },
+    {
+      "code": 6001,
+      "name": "Unauthorized",
+      "msg": "Caller is not authorized for this operation"
+    },
+    {
+      "code": 6002,
+      "name": "SupplyOverflow",
+      "msg": "Token supply would overflow"
+    }
+  ]
+}
