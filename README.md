@@ -1,11 +1,11 @@
-# NSSA Framework — Proof of Concept
+# LEZ Framework — Proof of Concept
 
-> Developer framework for building programs on NSSA/LEZ, inspired by Anchor for Solana.
+> Developer framework for building programs on LEZ, inspired by Anchor for Solana.
 
 ## What's Here
 
 ```
-lssa-dx-poc/
+lez-dx-poc/
 ├── README.md                          ← You are here
 ├── nssa-framework/                    ← Umbrella crate (re-exports)
 │   └── src/lib.rs
@@ -27,7 +27,7 @@ lssa-dx-poc/
 
 ## The Problem
 
-Every NSSA program requires ~50-80+ lines of boilerplate in the guest binary:
+Every LEZ program requires ~50-80+ lines of boilerplate in the guest binary:
 - `read_nssa_inputs()` / `write_nssa_outputs()` ceremony
 - Manual instruction enum definition
 - Match-dispatch with copy-paste account destructuring
@@ -89,7 +89,7 @@ mod token_program {
 
 ## Next Steps
 
-See the full analysis document (`lssa-dx-analysis.md`) for:
+See the full analysis document (`lez-dx-analysis.md`) for:
 - Complete pain point analysis (9 issues identified)
 - Comparison with Solana/Anchor and Ethereum approaches
 - 5-phase implementation roadmap

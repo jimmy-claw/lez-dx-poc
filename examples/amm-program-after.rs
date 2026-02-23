@@ -1,4 +1,4 @@
-//! # AMM Program — AFTER (With nssa-framework)
+//! # AMM Program — AFTER (With lez-framework)
 //!
 //! The AMM program is the most complex example, with 5 accounts for swap
 //! and cross-program invocation to the token program. This shows how

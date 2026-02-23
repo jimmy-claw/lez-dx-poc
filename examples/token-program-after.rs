@@ -1,9 +1,9 @@
-//! # Token Program — AFTER (With nssa-framework)
+//! # Token Program — AFTER (With lez-framework)
 //!
-//! The same token program rewritten using the nssa-framework proc macros.
+//! The same token program rewritten using the lez-framework proc macros.
 //! This replaces BOTH the guest binary AND the instruction enum definition.
 //!
-//! Note: This won't compile without the full NSSA core dependency — 
+//! Note: This won't compile without the full LEZ core dependency — 
 //! it's here to show the target developer experience.
 
 /*

@@ -1,9 +1,9 @@
 //! # Token Program — BEFORE (Current Pattern)
 //!
-//! This shows the current boilerplate required for every NSSA guest binary.
+//! This shows the current boilerplate required for every LEZ guest binary.
 //! This file is the guest binary entry point (guest/src/bin/token.rs).
 //!
-//! Note: This won't compile outside the NSSA workspace — it's here for comparison.
+//! Note: This won't compile outside the LEZ workspace — it's here for comparison.
 
 /*
 use borsh::{BorshDeserialize, BorshSerialize};

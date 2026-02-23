@@ -2,7 +2,7 @@
 name = "nssa-framework-macros"
 version = "0.1.0"
 edition = "2021"
-description = "Proc macros for the NSSA/LEZ program framework"
+description = "Proc macros for the LEZ program framework"
 
 [lib]
 proc-macro = true

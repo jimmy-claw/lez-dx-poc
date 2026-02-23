@@ -1,4 +1,4 @@
-//! IDL (Interface Definition Language) types for NSSA programs.
+//! IDL (Interface Definition Language) types for LEZ programs.
 //!
 //! The proc-macro generates an IDL JSON file at compile time that
 //! describes the program's interface. This module defines the
@@ -6,7 +6,7 @@
 
 use serde::{Deserialize, Serialize};
 
-/// Top-level IDL for an NSSA program.
+/// Top-level IDL for an LEZ program.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct NssaIdl {
     pub version: String,

@@ -1,4 +1,4 @@
-//! Structured error types for NSSA programs.
+//! Structured error types for LEZ programs.
 //!
 //! Replaces the current pattern of `panic!` and `.expect()` with
 //! proper Result-based error handling.
@@ -6,14 +6,14 @@
 use borsh::{BorshDeserialize, BorshSerialize};
 use thiserror::Error;
 
-/// Result type alias for NSSA program operations.
+/// Result type alias for LEZ program operations.
 /// All instruction handlers should return this type.
 pub type NssaResult = Result<NssaOutput, NssaError>;
 
 /// Re-export for convenience in result type
 pub use crate::types::NssaOutput;
 
-/// Structured error type for NSSA programs.
+/// Structured error type for LEZ programs.
 ///
 /// Programs can use the built-in variants for common errors,
 /// or use `Custom` for program-specific error codes.
