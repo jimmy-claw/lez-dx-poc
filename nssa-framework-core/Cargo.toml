@@ -2,7 +2,7 @@
 name = "nssa-framework-core"
 version = "0.1.0"
 edition = "2021"
-description = "Core types for the NSSA/LEZ program framework"
+description = "Core types for the LEZ program framework"
 
 [dependencies]
 borsh = { version = "1.0", features = ["derive"] }

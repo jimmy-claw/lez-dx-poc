@@ -1,7 +1,7 @@
 //! # NSSA Framework Proc Macros
 //!
 //! This crate provides the `#[nssa_program]` attribute macro that eliminates
-//! boilerplate in NSSA/LEZ guest binaries.
+//! boilerplate in LEZ guest binaries.
 //!
 //! ## Usage
 //!

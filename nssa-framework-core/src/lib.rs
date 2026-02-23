@@ -1,6 +1,6 @@
 //! # NSSA Framework Core
 //!
-//! Core types and traits for the NSSA program framework.
+//! Core types and traits for the LEZ program framework.
 //! This crate provides the foundational types that both the proc-macro
 //! and user programs depend on.
 

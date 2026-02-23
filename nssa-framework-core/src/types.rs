@@ -1,4 +1,4 @@
-//! Core types for the NSSA framework.
+//! Core types for the LEZ framework.
 
 use borsh::{BorshDeserialize, BorshSerialize};
 
@@ -9,11 +9,11 @@ use borsh::{BorshDeserialize, BorshSerialize};
 #[derive(Debug, Clone)]
 pub struct NssaOutput {
     /// Post-states for accounts modified by this instruction.
-    /// Maps to `Vec<AccountPostState>` in NSSA core.
+    /// Maps to `Vec<AccountPostState>` in LEZ core.
     pub post_states: Vec<AccountPostStateWrapper>,
     
     /// Chained calls (CPI) to other programs.
-    /// Maps to `Vec<ChainedCall>` in NSSA core.
+    /// Maps to `Vec<ChainedCall>` in LEZ core.
     pub chained_calls: Vec<ChainedCallWrapper>,
 }
 
@@ -35,7 +35,7 @@ impl NssaOutput {
     }
 }
 
-/// Wrapper around NSSA core's AccountPostState.
+/// Wrapper around LEZ core's AccountPostState.
 /// In a real implementation, this would be a newtype over the actual type.
 #[derive(Debug, Clone, BorshSerialize, BorshDeserialize)]
 pub struct AccountPostStateWrapper {
@@ -59,7 +59,7 @@ impl AccountPostStateWrapper {
     }
 }
 
-/// Wrapper around NSSA core's ChainedCall.
+/// Wrapper around LEZ core's ChainedCall.
 #[derive(Debug, Clone, BorshSerialize, BorshDeserialize)]
 pub struct ChainedCallWrapper {
     pub program_id: [u8; 32],

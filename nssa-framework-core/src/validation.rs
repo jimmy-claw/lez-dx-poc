@@ -21,7 +21,7 @@ pub fn validate_account_count(
 ///
 /// This is the main validation entry point called by generated code.
 /// In a real implementation, `accounts` would be `&[AccountWithMetadata]`
-/// from NSSA core.
+/// from LEZ core.
 ///
 /// # Generated usage
 /// ```rust,ignore

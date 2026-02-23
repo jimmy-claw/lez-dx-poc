@@ -1,6 +1,6 @@
 //! # NSSA Framework
 //!
-//! A developer framework for building programs on NSSA/LEZ,
+//! A developer framework for building programs on LEZ,
 //! similar to Anchor for Solana.
 //!
 //! ## Quick Start

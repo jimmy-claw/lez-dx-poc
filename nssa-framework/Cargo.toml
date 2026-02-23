@@ -2,7 +2,7 @@
 name = "nssa-framework"
 version = "0.1.0"
 edition = "2021"
-description = "Developer framework for building NSSA/LEZ programs (like Anchor for Solana)"
+description = "Developer framework for building LEZ programs (like Anchor for Solana)"
 
 [dependencies]
 nssa-framework-core = { path = "../nssa-framework-core" }
